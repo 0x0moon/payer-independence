@@ -8,8 +8,9 @@ ADMIT grants credit only, never permission to pay. Three-limb test
 v(1-max(chi, f, g)), g(x)=x, no hard cliff. Boundary tests: 195
 passing; leakage and maths checks passing in CI.
 
-Known limitations: off-ledger/unlinked returns are not observed and
-keep nearly all undeserved credit in pilot; most parameters are
+Known limitations: returns that move off-ledger or through unlinked
+wallets are not observed; in pilot, newcomer posing with an unlinked
+wallet kept nearly all undeserved credit; most parameters are
 invented and await calibration; independent chi verification still
 needed. No measured error rate is claimed.
 
