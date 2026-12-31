@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1212" width="1200" height="1212" role="img" aria-labelledby="ttl dsc" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="ttl">Admission Predicate: how a payment earns credit</title>
+<desc id="dsc">A payment from payer A to payee B always settles and bypasses the test. Collectors feed three limbs: control, funding and recapture. Recapture sets circularity chi, a scale from 0 to 1. Credit is v times one minus the largest of chi, f and g. A platform counts only that credit. One attacker behind both sides probes the test. Returns off the ledger are not observed.</desc>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7B8794"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F5FA8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9A5200"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2933"/></marker>
+<linearGradient id="chi"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#1F5FA8"/></linearGradient>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FFFFFF"/><path d="M0 0 V7" stroke="#4A5763" stroke-width="2.4"/></pattern>
+</defs>
+<rect width="1200" height="1212" fill="#FFFFFF"/>
+
+<g id="title">
+<text x="52" y="44" font-size="27" font-weight="700" fill="#1F2933" text-anchor="start">Admission Predicate: how a payment earns credit</text>
+<text x="52" y="72" font-size="16.5" font-weight="400" fill="#4A5763" text-anchor="start">Can one controller determine both sides, fund both sides and get the value back? The answer scales the credit, not the payment.</text>
+</g>
+
+<g id="blind-spot">
+<path d="M1100 208 V140 H104 V202" fill="none" stroke="#9A5200" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#ao)"/>
+<rect x="262" y="96" width="676" height="88" rx="6" fill="#FFFFFF" stroke="#9A5200" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="600" y="120" font-size="16" font-weight="700" fill="#9A5200" text-anchor="middle">8. BLIND SPOT: value returned off the ledger</text>
+<text x="600" y="143" font-size="16" font-weight="600" fill="#1F2933" text-anchor="middle">Known limitation — off-ledger returns not observed.</text>
+<text x="600" y="166" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">Invisible to χ, like wallets nobody can link. Can keep nearly all undeserved credit.</text>
+</g>
+
+<g id="settlement">
+<path d="M184 236 H1008" fill="none" stroke="#1F2933" stroke-width="5" marker-end="url(#ak)"/>
+<rect x="52" y="208" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#1F2933" stroke-width="2"/>
+<rect x="1016" y="208" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#1F2933" stroke-width="2"/>
+<text x="118" y="234" font-size="17" font-weight="700" fill="#1F2933" text-anchor="middle">Payer A</text>
+<text x="118" y="254" font-size="15" font-weight="400" fill="#4A5763" text-anchor="middle">an agent</text>
+<text x="1082" y="234" font-size="17" font-weight="700" fill="#1F2933" text-anchor="middle">Payee B</text>
+<text x="1082" y="254" font-size="15" font-weight="400" fill="#4A5763" text-anchor="middle">an agent</text>
+<text x="600" y="222" font-size="16" font-weight="700" fill="#1F2933" text-anchor="middle">1. Payment T, value v, bypasses the test</text>
+<text x="600" y="264" font-size="17" font-weight="700" fill="#1F2933" text-anchor="middle">Payment always settles — ADMIT grants credit only, never permission to pay.</text>
+</g>
+
+<g id="observe">
+<path d="M210 239 V338" fill="none" stroke="#7B8794" stroke-width="2" marker-end="url(#ag)"/>
+<text x="222" y="304" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">public and platform data about A, B and T</text>
+</g>
+
+<g id="collectors">
+<rect x="52" y="346" width="204" height="358" rx="6" fill="#F5F7F9" stroke="#7B8794" stroke-width="1.5"/>
+<text x="66" y="372" font-size="16" font-weight="700" fill="#1F2933" text-anchor="start">2. Evidence collectors</text>
+<circle cx="72" cy="393" r="3" fill="#4A5763"/>
+<text x="83" y="398" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Control signals</text>
+<circle cx="72" cy="415" r="3" fill="#4A5763"/>
+<text x="83" y="420" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Funding flows</text>
+<circle cx="72" cy="437" r="3" fill="#4A5763"/>
+<text x="83" y="442" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Recapture paths</text>
+<circle cx="72" cy="459" r="3" fill="#4A5763"/>
+<text x="83" y="464" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Price</text>
+<circle cx="72" cy="481" r="3" fill="#4A5763"/>
+<text x="83" y="486" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Behaviour</text>
+<path d="M66 502 H242" fill="none" stroke="#7B8794" stroke-width="1"/>
+<text x="66" y="526" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Inputs, not oracles: they</text>
+<text x="66" y="548" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">can miss or misread.</text>
+<text x="66" y="570" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">Known limitation: papers</text>
+<text x="66" y="592" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">supplied by a caller</text>
+<text x="66" y="614" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">can be false. The venue</text>
+<text x="66" y="636" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">that runs them is trusted.</text>
+</g>
+
+<g id="trust-boundary">
+<path d="M274 314 V850" fill="none" stroke="#4A5763" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="282" y="331" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start" font-style="italic">trust boundary</text>
+</g>
+
+<g id="verdict-checks">
+<path d="M256 366 H918" fill="none" stroke="#7B8794" stroke-width="2" marker-end="url(#ag)"/>
+<text x="370" y="357" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">checks done, price and pattern findings</text>
+</g>
+
+<g id="attacker-bus">
+<path d="M342 888 V476 H362" fill="none" stroke="#9A5200" stroke-width="2.5" marker-end="url(#ao)"/>
+<path d="M342 604 H362" fill="none" stroke="#9A5200" stroke-width="2.5" marker-end="url(#ao)"/>
+<path d="M342 736 H362" fill="none" stroke="#9A5200" stroke-width="2.5" marker-end="url(#ao)"/>
+</g>
+
+<g id="evidence-arrows">
+<path d="M262 424 H354" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M256 424 H362" fill="none" stroke="#7B8794" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M262 552 H354" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M256 552 H362" fill="none" stroke="#7B8794" stroke-width="2" marker-end="url(#ag)"/>
+<path d="M262 684 H354" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M256 684 H362" fill="none" stroke="#7B8794" stroke-width="2" marker-end="url(#ag)"/>
+<text x="280" y="413" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">control</text>
+<text x="280" y="541" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">funding</text>
+<text x="280" y="673" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">returns</text>
+</g>
+
+<g id="limbs">
+<text x="370" y="390" font-size="15.5" font-weight="700" fill="#1F2933" text-anchor="start">3. Three limbs: can one controller…</text>
+<rect x="370" y="400" width="268" height="54" rx="6" fill="#FFFFFF" stroke="#7B8794" stroke-width="1.5"/>
+<text x="382" y="422" font-size="16" font-weight="700" fill="#1F2933" text-anchor="start">(i) determine both sides?</text>
+<text x="382" y="443" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">If proven, credit falls to zero</text>
+<rect x="370" y="528" width="268" height="54" rx="6" fill="#FFFFFF" stroke="#7B8794" stroke-width="1.5"/>
+<text x="382" y="550" font-size="16" font-weight="700" fill="#1F2933" text-anchor="start">(ii) fund both sides?</text>
+<text x="382" y="571" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Credit falls as the share rises</text>
+<rect x="370" y="660" width="268" height="54" rx="6" fill="#FFFFFF" stroke="#7B8794" stroke-width="1.5"/>
+<text x="382" y="682" font-size="16" font-weight="700" fill="#1F2933" text-anchor="start">(iii) recapture the value?</text>
+<text x="382" y="703" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Credit falls by the share returned</text>
+<rect x="370" y="454" width="268" height="54" rx="4" fill="#FCF1E2" stroke="#9A5200" stroke-width="1.5"/>
+<path d="M386 465 l7 7 l-7 7 l-7 -7 z" fill="#9A5200"/>
+<text x="400" y="477" font-size="15" font-weight="700" fill="#9A5200" text-anchor="start">Sybil pair</text>
+<text x="382" y="497" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Caught only if the link is found</text>
+<rect x="370" y="582" width="268" height="54" rx="4" fill="#FCF1E2" stroke="#9A5200" stroke-width="1.5"/>
+<path d="M386 593 l7 7 l-7 7 l-7 -7 z" fill="#9A5200"/>
+<text x="400" y="605" font-size="15" font-weight="700" fill="#9A5200" text-anchor="start">Flash funding</text>
+<text x="382" y="625" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Taxed if the funder is traced</text>
+<rect x="370" y="714" width="268" height="54" rx="4" fill="#FCF1E2" stroke="#9A5200" stroke-width="1.5"/>
+<path d="M386 725 l7 7 l-7 7 l-7 -7 z" fill="#9A5200"/>
+<text x="400" y="737" font-size="15" font-weight="700" fill="#9A5200" text-anchor="start">Wash loop</text>
+<text x="382" y="757" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Taxed by χ if the return is traced</text>
+</g>
+
+<g id="newcomer">
+<rect x="52" y="712" width="204" height="126" rx="4" fill="#FCF1E2" stroke="#9A5200" stroke-width="1.5"/>
+<path d="M68 723 l7 7 l-7 7 l-7 -7 z" fill="#9A5200"/>
+<text x="82" y="735" font-size="15" font-weight="700" fill="#9A5200" text-anchor="start">Newcomer posing</text>
+<text x="64" y="755" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Not reliably caught. Thin</text>
+<text x="64" y="774" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">evidence withholds credit,</text>
+<text x="64" y="793" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">but with an unlinked</text>
+<text x="64" y="812" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">wallet it can still pass.</text>
+</g>
+
+<g id="limb-outputs">
+<path d="M638 424 H918" fill="none" stroke="#1F5FA8" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="652" y="414" font-size="15" font-weight="600" fill="#1F5FA8" text-anchor="start">control: 0 credit; shared stake: g</text>
+<path d="M638 552 H918" fill="none" stroke="#1F5FA8" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="652" y="542" font-size="15" font-weight="600" fill="#1F5FA8" text-anchor="start">common funder penalty: f</text>
+<path d="M638 687 H686" fill="none" stroke="#1F5FA8" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="666" y="677" font-size="14.5" font-weight="600" fill="#1F5FA8" text-anchor="middle">returns</text>
+<path d="M888 687 H918" fill="none" stroke="#1F5FA8" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="905" y="677" font-size="17" font-weight="700" fill="#1F5FA8" text-anchor="middle">χ</text>
+</g>
+
+<g id="chi">
+<rect x="694" y="582" width="194" height="240" rx="6" fill="#FFFFFF" stroke="#1F5FA8" stroke-width="2"/>
+<text x="706" y="607" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">4. Circularity χ</text>
+<text x="706" y="629" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Share of the value that</text>
+<text x="706" y="648" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">comes back, 0 to 1</text>
+<rect x="712" y="676" width="158" height="16" rx="3" fill="url(#chi)" stroke="#1F5FA8" stroke-width="1.5"/>
+<path d="M712 692 V698" fill="none" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M751.5 692 V698" fill="none" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M791 692 V698" fill="none" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M830.5 692 V698" fill="none" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M870 692 V698" fill="none" stroke="#1F2933" stroke-width="1.2"/>
+<path d="M775.2 676 l-7 -11 h14 z" fill="#1F2933"/>
+<text x="787.2" y="671" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">0.4</text>
+<text x="712" y="714" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">0</text>
+<text x="870" y="714" font-size="15" font-weight="400" fill="#1F2933" text-anchor="middle">1</text>
+<text x="791" y="714" font-size="15" font-weight="400" fill="#4A5763" text-anchor="middle">a scale</text>
+<text x="706" y="743" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">Looks two years back</text>
+<text x="706" y="762" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">and ahead. Weight</text>
+<text x="706" y="781" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">tapers, day 365 to 730</text>
+<text x="706" y="800" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">(policy choice)</text>
+</g>
+
+<g id="credit">
+<rect x="926" y="346" width="222" height="476" rx="6" fill="#E6EFF9" stroke="#1F5FA8" stroke-width="2.5"/>
+<text x="940" y="374" font-size="17" font-weight="700" fill="#1F2933" text-anchor="start">5. Scaled credit</text>
+<text x="940" y="410" font-size="25" font-weight="700" fill="#1F5FA8" text-anchor="start">v (1 − χ)</text>
+<text x="940" y="434" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">in the simple case. In full:</text>
+<text x="940" y="460" font-size="18.5" font-weight="700" fill="#1F5FA8" text-anchor="start">v (1 − max(χ, f, g))</text>
+<text x="940" y="483" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">χ at its cautious upper end</text>
+<path d="M940 498 H1134" fill="none" stroke="#1F5FA8" stroke-width="1"/>
+<text x="940" y="520" font-size="15" font-weight="700" fill="#1F2933" text-anchor="start">Worked example, v = 100</text>
+<text x="940" y="539" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">(f = 0, g = 0, χ known)</text>
+<text x="940" y="564" font-size="15.5" font-weight="600" fill="#1F2933" text-anchor="start">χ = 0  →  credit 100</text>
+<rect x="940" y="572" width="194" height="22" fill="#1F5FA8"/>
+<text x="950" y="588" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">100</text>
+<text x="940" y="617" font-size="15.5" font-weight="600" fill="#1F2933" text-anchor="start">χ = 0.4  →  credit 60</text>
+<rect x="1056.4" y="625" width="77.6" height="22" fill="url(#hatch)" stroke="#4A5763" stroke-width="1.2"/>
+<rect x="940" y="625" width="116.4" height="22" fill="#1F5FA8"/>
+<text x="950" y="641" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">60</text>
+<rect x="1080" y="628" width="30" height="16" fill="#FFFFFF"/>
+<text x="1095" y="641" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">40</text>
+<text x="940" y="670" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">An honest pair with χ = 0</text>
+<text x="940" y="689" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">earns exactly 100. No cliff.</text>
+<path d="M940 702 H1134" fill="none" stroke="#1F5FA8" stroke-width="1"/>
+<text x="940" y="724" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Only ADMIT earns credit.</text>
+<text x="940" y="743" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Too little evidence, or a</text>
+<text x="940" y="762" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">finding not rebutted, holds</text>
+<text x="940" y="781" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">credit back, never the</text>
+<text x="940" y="800" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">payment.</text>
+</g>
+
+<g id="consumer">
+<path d="M1037 822 V880" fill="none" stroke="#1F5FA8" stroke-width="4" marker-end="url(#ab)"/>
+<text x="1025" y="860" font-size="15" font-weight="600" fill="#1F5FA8" text-anchor="end">scaled credit (60 of 100)</text>
+<rect x="694" y="888" width="454" height="132" rx="6" fill="#FFFFFF" stroke="#1F5FA8" stroke-width="2"/>
+<text x="708" y="914" font-size="17" font-weight="700" fill="#1F2933" text-anchor="start">6. Credit consumer</text>
+<text x="708" y="936" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Platform, marketplace or reputation system</text>
+<rect x="708" y="951" width="16" height="16" fill="#1F5FA8"/>
+<text x="733" y="964" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Counts only scaled credit: volume, rewards, ranking</text>
+<rect x="708" y="977" width="16" height="16" fill="url(#hatch)" stroke="#4A5763" stroke-width="1.2"/>
+<text x="733" y="990" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">The rest is discounted, not confiscated:</text>
+<text x="733" y="1009" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">the payment itself is untouched</text>
+</g>
+
+<g id="attacker">
+<rect x="52" y="888" width="586" height="132" rx="6" fill="#FCF1E2" stroke="#9A5200" stroke-width="2.5"/>
+<path d="M74 902 l9 9 l-9 9 l-9 -9 z" fill="#9A5200"/>
+<text x="92" y="917" font-size="17" font-weight="700" fill="#9A5200" text-anchor="start">7. Attacker: one controller behind both A and B</text>
+<text x="66" y="944" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Pays itself and tries to turn the payment into undeserved credit.</text>
+<text x="66" y="965" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Each arrow is an attempt; each tag says what happens to it.</text>
+<text x="66" y="990" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">Detection depends on finding the link or the return. How often that</text>
+<text x="66" y="1009" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">works has not been measured.</text>
+</g>
+
+<g id="attacker-loop">
+<path d="M154 888 V848" fill="none" stroke="#9A5200" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="168" y="871" font-size="15" font-weight="600" fill="#9A5200" text-anchor="start">poses as new</text>
+<text x="354" y="868" font-size="15" font-weight="600" fill="#9A5200" text-anchor="start">attack attempts</text>
+<path d="M52 954 H26 V238 H44" fill="none" stroke="#9A5200" stroke-width="2.5" marker-end="url(#ao)"/>
+<path d="M345 1020 V1046 H1174 V238 H1156" fill="none" stroke="#9A5200" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="0" y="0" font-size="15" font-weight="600" fill="#9A5200" text-anchor="middle" transform="translate(43 806) rotate(-90)">controls A</text>
+<text x="690" y="1041" font-size="15" font-weight="600" fill="#9A5200" text-anchor="start">the same controller controls B</text>
+</g>
+
+<g id="status">
+<rect x="52" y="1064" width="1096" height="72" rx="4" fill="#E9EDF1" stroke="#4A5763" stroke-width="1.5"/>
+<text x="68" y="1093" font-size="16" font-weight="600" fill="#1F2933" text-anchor="start">Formalisation v0.7 — Gate A shipped with limitations (2026-12-30). Gate B simulation: pre-freeze run in progress,</text>
+<text x="68" y="1118" font-size="16" font-weight="600" fill="#1F2933" text-anchor="start">invented rates, result published either way. No measured error rate claimed yet.</text>
+</g>
+
+<g id="key">
+<path d="M52 1168 H92" fill="none" stroke="#1F2933" stroke-width="5"/>
+<text x="100" y="1173" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">payment</text>
+<path d="M190 1168 H230" fill="none" stroke="#7B8794" stroke-width="2"/>
+<text x="238" y="1173" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">evidence</text>
+<path d="M332 1168 H372" fill="none" stroke="#1F5FA8" stroke-width="3"/>
+<text x="380" y="1173" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">credit path</text>
+<path d="M492 1168 H532" fill="none" stroke="#9A5200" stroke-width="2.5"/>
+<path d="M512 1161 l7 7 l-7 7 l-7 -7 z" fill="#9A5200"/>
+<text x="540" y="1173" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">attacker</text>
+<path d="M634 1168 H674" fill="none" stroke="#9A5200" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="682" y="1173" font-size="15" font-weight="400" fill="#1F2933" text-anchor="start">not observed</text>
+<text x="1148" y="1173" font-size="15" font-weight="400" fill="#4A5763" text-anchor="end">χ, f, g: shares from 0 to 1</text>
+<text x="52" y="1198" font-size="15" font-weight="400" fill="#4A5763" text-anchor="start">f: largest single common funder’s penalty.  g: smaller of one holder’s two stakes.</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNmU0M2QxNS01ZWU3LTRkZTItYTI1Mi0yMWQ2NjYxOTJhOTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaP+K0s3TLXZVELYkx++/37MAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3MjU3ZTUxOC05ZTIzLTRmYjItYWUwNC0wMjEwYTI2NzljYWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNocsZvqSQL6Q+woC9E52FyGAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSBKvgifpUyv9EHJyUX0HTYGg9bFK7rq0VrHRYHs1DjmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIMl+b2uCxWeUL87Rfp0R18AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIE3+DO/EGQmp0epEpntsgOebHtgO+o3Z2EufZfI45uIGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVP4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI2ZTQzZDE1LTVlZTctNGRlMi1hMjUyLTIxZDY2NjE5MmE5MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmVkMWVmYjMyLWVjYWEtNDA4Ny1hYThkLTllMmNhZDI5YWYzM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBIEq+CJ+lTK/0QcnJRfQdNgaD1sUruurRWsdFgezUOOaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyQRh+Ztfo9OEVGEHLkNwbXaPygsiqGmugPm+HRRTicSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggQTaLmqnKqO3QscEwL90MDzz1MEIYHsSs17/Qke/3Rah0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOM/CeZKvAHCadEETxUvl6sFWS+56P0KZhiTRDq6znzUWX28TG/xLll3ZGw2Pc4wSgAGRGcn2qox55AitiaCevw=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,194 @@
+tag,name,type,value,low,high,sweep,status,reason,enforced_in
+INV-1,multisig_cap,frac,1/2,0,1,1/3;2/3,invented,Control share when fewer keys than the threshold are held,predicate.py
+INV-2,theta_fund,frac,1/4,0,1,1/10;1/2,invented,Funding share at which credit reaches zero and limb (ii) holds,predicate.py
+INV-116,band_start,frac,1/20,0,1,0;1/10,invented,Funding share at which the graduated band starts,predicate.py
+INV-6,q_presumptive,frac,3/5,0,1,2/5;4/5,invented,Strength of a presumptive fact in S,predicate.py
+INV-7,q_flag,frac,3/20,0,1,1/20;3/10,invented,"Strength of a flag, and of a rebutted fact",predicate.py
+INV-8,w_behavioural,frac,1/2,0,1,0;1/4;3/4,invented,Class weight,predicate.py
+INV-9,w_price,frac,3/10,0,1,0;3/20;1/2,invented,Class weight,predicate.py
+INV-19,slot_weights,fracs,1/2;3/10;1/5,0,1,1/3;1/3;1/3,invented,"Primary, secondary and attested slot in each class",predicate.py
+INV-20,tau_placeholder,frac,1/2,0,1,calibrated,invented,Used only until a threshold is calibrated,predicate.py
+INV-26,min_core_coverage,frac,1/10,0,1,1/20;1/5,invented,Below this a core class counts as unchecked,predicate.py
+INV-28,passive_max_burden,frac,1/10,0,1,1/20;1/5,invented,Largest burden one passive holder may exclude. Now enforced in code,predicate.py
+-,window_fwd,int,30,0,365,7;90,analogy,"IRC s.1091, 30 days after. Day 30 is inside",predicate.py
+INV-4,retired_cut,frac,1/4,0,1,-,invented,"The old cut on chi. Used only by the comparison design for F7. Not swept: an illustration or reference, no result depends on it",predicate.py
+-,min_key_bytes,int,32,16,1024,-,policy,Shortest signing key the engine accepts. Not swept: a test setting or a policy choice,predicate.py
+INV-13,review_days,ints,90;365;545;730,1,3650,60;180;365;730,invented,Scheduled re-traces,specification
+INV-23,newcomer_days,int,30,1,365,10;60,invented,Under this many days of history is a newcomer,predicate.py
+INV-23,newcomer_parties,int,5,1,1000,3;10,invented,Fewer than this many counterparties is a newcomer,predicate.py
+INV-117,chi_confidence,frac,19/20,0,1,9/10;99/100,policy,Joint confidence of the upper value of chi over the estimated inputs,collectors.py
+INV-16,r_grid,fracs,0;1/20;1/10;1/5,0,1,-,invented,Net cost of capital per year. The list is itself the sweep,specification
+-,fee_rate,frac,17/10000,0,1,0;1/100,sourced-unchecked,"Fee per dollar at an assumed 10 USD payment, from Anduin's 0.017 USD per payment",attacker.py
+INV-82,g_v,fracs,1/50;1/20;1/5,0,10,-,invented,Attacker's value per credited dollar. The list is itself the sweep,run_gate_b.py
+INV-83,bond,fracs,0;1/10;1,0,10,-,invented,Forfeit per dollar of v. The list is itself the sweep,specification
+INV-84,bond_days,int,30,0,3650,365,invented,Days a bond is held,attacker.py
+INV-85,pi_struct,fracs,0;3/10;3/5,0,1,-,invented,Illustrative chance that control or funding is traced. Not swept: the list is the sweep,check_maths.py
+INV-86,clawback,fracs,1;1/2;0,0,1,-,invented,Share of rewards recovered when credit is withdrawn. Not swept: the list is the sweep,attacker.py
+INV-87,identity_cost,float,1,0,1000,0.01;50,invented,USD per fresh identity,attacker.py
+INV-118,aging_cost_day,float,0.05,0,100,0.005;0.5,invented,USD per identity per day of real-looking history,attacker.py
+INV-119,nominee_cost,float,50,0,10000,5;500,invented,USD for a nominee owner on one side,attacker.py
+INV-120,forge_cost,float,20,0,10000,2;200,invented,USD per forged document per unit of quality,attacker.py
+INV-121,invoice_cost,float,5,0,10000,0.5;50,invented,USD per false invoice,attacker.py
+INV-122,offledger_haircut,frac,1/20,0,1,0;1/5,invented,Share lost when value returns off the ledger,attacker.py
+INV-123,hop_fee,frac,1/1000,0,1,0;1/100,invented,Share lost at each intermediary,attacker.py
+INV-124,stream_usd,float,1000,0.01,1000000000.0,10;100000,invented,Value of one payment stream under test,world.py
+INV-125,funder_capital_days,int,30,0,3650,7;365,invented,Days that outside funding capital is tied up,attacker.py
+INV-17,world_principals,int,10000,1,1000000000,5000;20000,invented,Scale,power_calc.py
+INV-17,world_wallets,int,50000,1,1000000000,25000;100000,invented,Scale,power_calc.py
+INV-17,world_payments,int,1000000,1,10000000000,500000;2000000,invented,Scale,specification
+-,payment_median_usd,float,0.01,0,1000000.0,0.001;0.10,sourced-unchecked,"Anduin (arXiv 2611.05586), read through a summariser",specification
+INV-30,fleet_tail,float,1.5,1,5,1.2;2.0,invented,Pareto exponent of agents per principal,specification
+INV-31,ticket_large_share,frac,1/10,0,1,1/2,invented,"Share of large payments (lognormal, median 25 USD); the rest are micro",specification
+INV-32,repeat_rate,frac,3/5,0,1,3/10;4/5,invented,Honest buyer returns to the same seller,specification
+INV-33,honest_mix,text,equal across honest strata,,,real mix when known,invented,Honest strata,specification
+INV-34,lag_fast,ints,0;30,0,365,0;7,invented,"Return lag in days, uniform",world.py
+INV-35,lag_slow,ints,31;365,0,3650,31;90,invented,"Slow recapture, uniform",world.py
+INV-36,hops,ints,1;5,0,100,1;10,invented,"Intermediaries on a return path, uniform",world.py
+INV-37,related_share,range,0.20;0.60,0,1,0.05;0.20,invented,Case 4 common ownership,world.py
+INV-38,price_gap,range,0.10;0.50,0,1,0.05;0.80,invented,Case 4 and 5: 1 minus fair value,world.py
+INV-39,revenue_share,range,0.05;0.30,0,1,0.01;0.50,invented,Honest revenue-share returns,world.py
+INV-40,coord_share,range,0.05;0.20,0,1,0.01;0.40,invented,Coordinator's fee,world.py
+INV-41,subsidy,range,0;0.10,0,10,0.25;1.0,invented,Venue rewards per dollar in case 12,specification
+INV-42,split_sizes,ints,25;100;1000,1,1000000,-,invented,Split round trips. The list is itself the sweep,power_calc.py
+INV-42,split_mix,ints,50;8;2,0,1000,-,invented,"Components of each split size per world, so wallets fit the world. Not swept: a test setting or a policy choice",power_calc.py
+INV-43,dust_ratio,range,0.1;10,0,1000,0.01;100,invented,Unsolicited inflow as a multiple of v,world.py
+INV-44,history_established,ints,90;720,0,10000,30;90,invented,Observable history in days,world.py
+INV-45,history_new,ints,0;29,0,365,-,invented,Fixed by the newcomer rule. Not swept: a test setting or a policy choice,world.py
+INV-126,parties_established,ints,5;200,0,1000000,5;20,invented,Counterparties seen,world.py
+INV-46,honest_bot_rate,frac,3/20,0,1,1/20;2/5,invented,Honest pairs with regular patterns,world.py
+INV-47,authority_constrained,frac,1/10,0,1,0;3/10,invented,Majority holders who face a veto,world.py
+INV-48,refund_share,range,0.10;0.80,0,1,-,invented,"Unspent session deposit, as a share of what was spent. Not swept: a test setting or a policy choice",world.py
+INV-49,captive_authority,frac,1/2,0,1,1/5;4/5,invented,Case 5: payer's controller can also accept for the payee,world.py
+INV-50,fair_value_honest,range,0.85;1.00,0,1,0.7;1.0,invented,True z for honest trade,world.py
+INV-127,partial_funder,range,0.05;0.24,0,1,0.01;0.24,invented,Funding-band stratum: honest pairs sharing a discretionary funder below the limb,world.py
+INV-128,loan_size,range,0.5;2.0,0,100,0.1;10,invented,"Honest arm's-length loan from payee to payer, times v",world.py
+INV-129,loan_value,range,0.95;1.00,0,1,0.8;1.0,invented,Expected repayment value of an honest loan at the time it is made,world.py
+INV-130,common_investor,range,0.05;0.19,0,1,0.01;0.19,invented,Honest stratum: one investor holds this much of both sides,world.py
+INV-131,grant_day,int,-3,-30,0,-20,invented,"Day on which money is advanced before a payment (loans, flash funding)",world.py
+INV-132,ring_size,ints,3;5,2,100,2;25,invented,Members of a rotating ring,world.py
+INV-51,p_authority,frac,3/5,0,1,3/10;9/10,invented,Common authority leaves a filing,world.py
+INV-52,p_authority_signed,frac,7/10,0,1,3/10;1,invented,That filing is signed,world.py
+INV-133,p_no_veto_record,frac,1/2,0,1,1/5;4/5,invented,A signed record also shows that nobody else can veto,world.py
+INV-53,fa_authority,frac,1/200,0,1,1/1000;1/50,invented,False common-authority report,world.py
+INV-54,p_veto_missed,frac,3/10,0,1,1/10;3/5,invented,Registry overlooks an outside veto,world.py
+INV-55,p_influence,frac,3/5,0,1,3/10;9/10,invented,A stake leaves a filing,world.py
+INV-57,p_delta_proof,frac,1/5,0,1,0;1/2,invented,Funder's discretion is documented in a signed record,world.py
+INV-58,interval_width,frac,1/20,0,1,1/50;3/20,invented,Half-width of the interval around an estimated share,collectors.py
+INV-60,misread_delta_up,frac,3/20,0,1,1/20;3/10,invented,Discretion wrongly asserted,collectors.py
+INV-61,p_return_hop,frac,9/10,0,1,7/10;49/50,invented,One transfer on a return path is visible,collectors.py
+INV-62,p_return_decay,float,0.999,0,1,0.995;1.0,invented,Per day of lag,collectors.py
+INV-134,p_link_proven,frac,3/10,0,1,1/10;3/5,invented,The link clue is proof-grade,world.py
+INV-135,p_link_possible,frac,1/5,0,1,0;2/5,invented,A link clue is too weak for the point value and counts only in the upper value,collectors.py
+INV-64,fa_link,frac,1/500,0,1,0;1/100,invented,Unrelated wallets wrongly linked,collectors.py
+INV-66,fa_pattern,frac,3/100,0,1,1/100;1/10,invented,Matched pattern reported when they are not,collectors.py
+INV-67,p_refund_misread,frac,3/20,0,1,0;1/2,invented,Unspent deposit recorded as a separate transfer with no reference,world.py
+INV-68,price_report_cut,frac,1/5,0,1,1/10;3/10,invented,Estimated gap from fair value that is reported,collectors.py
+INV-69,price_noise_sd,float,0.10,0,1,0.05;0.3,invented,Error in estimated fair value,world.py
+INV-136,p_invoice_honest,frac,19/20,0,1,4/5;1,invented,An honest payment for value carries terms that can be priced,world.py
+INV-137,invoice_fooled,frac,1/2,0,1,0;1,invented,How far a false invoice moves the price estimate towards the claimed value,world.py
+INV-71,nominal_power,fracs,9/10;4/5;3/5,0,1,7/10;3/5;2/5,invented,Check power by slot at full history. The same for every pair,collectors.py
+INV-72,history_full,int,90,1,3650,30;180,invented,Days of history for full check power,collectors.py
+INV-73,p_false_certificate,frac,9/10,0,1,1/2;1,invented,Dependent pairs that sign a false certificate,world.py
+INV-74,p_clerical_error,frac,1/100,0,1,0;1/20,invented,Honest certificate contradicted by mistake,world.py
+INV-138,nominee_effect,frac,7/10,0,1,3/10;19/20,invented,Share of authority filings and link clues a nominee removes,world.py
+INV-75,rebuttal_filed,frac,7/10,0,1,3/10;1,invented,A pair contests a presumptive fact. One rate for everyone (was INV-75 and INV-76),collectors.py
+INV-139,doc_exists,frac,4/5,0,1,1/2;19/20,invented,A genuine explanation is documented,world.py
+INV-140,doc_forged_naive,frac,3/10,0,1,0;3/5,invented,"Quality of a careless forgery, where a genuine document is 1",world.py
+INV-141,doc_noise_sd,float,0.30,0,5,0.1;0.6,invented,Adjudicator's error in judging a document's quality,collectors.py
+INV-142,doc_cut,frac,7/10,0,1,1/2;9/10,policy,Quality at which the adjudicator accepts,collectors.py
+INV-79,passive_ok_false,frac,1/20,0,1,0;1/5,invented,Adjudicator upholds a false passive claim,specification
+INV-81,adjudication_days,int,7,0,365,1;30,invented,Delay before a ruling,specification
+INV-88,oracle_queries,int,100,0,1000000,0;10;1000,invented,Verdicts an attacker may buy. Shared with the red team,attacker.py
+INV-89,adapt_rounds,int,5,1,100,1;10,invented,"Optimise, observe, repeat (full run)",run_gate_b.py
+INV-90,search_random,int,200,1,1000000,100;400,invented,Random strategies in each round (full run),run_gate_b.py
+INV-90,search_ce_steps,int,5,0,1000,3;10,invented,Cross-entropy steps in each round (full run),run_gate_b.py
+INV-90,search_ce_size,int,100,1,1000000,50;200,invented,Strategies per cross-entropy step (full run),run_gate_b.py
+INV-143,search_streams,int,30,1,1000000,15;60,invented,Streams per strategy while searching (full run). The frozen strategy is scored on adaptive_components per world,run_gate_b.py
+INV-91,elite_share,frac,1/10,0,1,1/20;1/5,invented,Cross-entropy elite,attacker.py
+INV-144,ce_noise,float,0.10,0,1,0.05;0.2,invented,"Spread kept around the elite, as a share of each range",attacker.py
+INV-92,spend_cap,float,2,0,100,1;5,invented,"Largest spend, times g_v per target dollar",attacker.py
+INV-93,poser_arms,text,one arm forced to pose as newcomers; one arm free,,,-,policy,Both arms always run. Not swept: a test setting or a policy choice,specification
+INV-112,range_lag,ints,0;800,0,3650,0;1100,invented,Attacker's return lag,attacker.py
+INV-112,range_hops,ints,0;10,0,100,0;20,invented,Attacker's intermediaries,attacker.py
+INV-112,range_split,ints,1;25,1,1000,1;100,invented,Wallets a stream is split across,attacker.py
+INV-112,range_history,ints,0;720,0,10000,0;365,invented,Attacker's history in days,attacker.py
+INV-112,range_parties,ints,0;50,0,1000000,0;200,invented,Attacker's visible counterparties,attacker.py
+INV-166,range_funders,ints,1;10,1,1000,1;20,invented,Identities an attacker splits its advance funding across,attacker.py
+INV-112,range_probe,ints,1;100,1,1000000,1;10,invented,Set-ups tried before volume goes to the best. Capped by oracle_queries,attacker.py
+INV-115,attacker_target,int,200,1,1000000,100;500,invented,Test streams per strategy (full run). A strategy succeeds if undeserved credit is worth more than its cost,specification
+INV-145,adaptive_components,int,200,1,1000000,100;400,invented,Streams of each frozen strategy per test world (full run),power_calc.py
+INV-146,adaptive_discordance,frac,1/2,0,1,1/4;1,invented,"Variance of the credit difference between two designs that face different attackers, assumed for power",power_calc.py
+INV-147,round_steps,int,1000,10,1000000000,-,invented,Shares are rounded to this many parts before exact arithmetic. Not swept: a test setting or a policy choice,world.py
+INV-148,r_base,frac,1/10,0,1,0;1/20;1/5,invented,Net cost of capital per year in the central case,attacker.py
+INV-18,test_worlds,int,200,1,100000,100;400,invented,"Independent test worlds (was 100 in v0.5), from power_calc.py",power_calc.py
+INV-24,test_components,int,60,1,1000000,40;100,invented,"Per stratum per world, from power_calc.py",power_calc.py
+INV-94,tuning_worlds,int,10,1,100000,5;20,invented,Never used for calibration or test,power_calc.py
+INV-149,calibration_worlds,int,200,1,100000,100;400,invented,Separate worlds that set one deployed threshold. One random component of each counts towards the guarantee,power_calc.py
+INV-95,calibration_components,int,50,1,1000000,25;100,invented,"Honest components per calibration world, and the same number of newcomers",power_calc.py
+INV-22,alpha_component,frac,1/20,0,1,1/100;1/10,policy,Honest pairs failing S < tau,power_calc.py
+INV-150,tau_confidence,frac,19/20,0,1,9/10;99/100,policy,Confidence that the deployed threshold meets alpha,power_calc.py
+INV-29,total_honest_target,frac,1/10,0,1,1/20;1/5,policy,Honest credit withheld for any reason. Designs are matched to it,run_gate_b.py
+INV-96,icc,frac,1/100,0,1,0;1/20,invented,Within-world correlation assumed for power,power_calc.py
+INV-114,discordance,frac,1/10,0,1,1/20;1/5,invented,"Mean absolute credit difference between two designs, assumed for power",power_calc.py
+INV-97,confidence,frac,19/20,0,1,9/10;99/100,policy,Two-sided intervals,power_calc.py
+INV-98,power,frac,4/5,0,1,9/10,policy,,power_calc.py
+INV-25,prevalence_low,fracs,1/100;1/10,0,1,-,invented,Reweighting points. Not swept: the list is the sweep,specification
+-,ref_removed_tx,frac,39/100,0,1,-,sourced-unchecked,"Visa/Artemis to 21 Apr 2026: share of TRANSACTIONS removed as wash and test activity. Not a pair prevalence. Not swept: an illustration or reference, no result depends on it",specification
+-,ref_removed_usd,frac,89/100,0,1,-,sourced-unchecked,"Same source, share of DOLLARS. Not a pair prevalence. Not swept: an illustration or reference, no result depends on it",specification
+INV-15,flip_tolerance,frac,1/20,0,1,-,policy,Share of verdicts one step in a cut may flip. Not swept: a test setting or a policy choice,specification
+INV-107,verifier_overlap,fracs,0;1/2;1,0,1,-,invented,Two verifiers share a collector feed. Not swept: the list is the sweep,specification
+INV-108,w_solvency_ablation,frac,3/10,0,1,-,invented,Solvency weight in one sensitivity run. Not swept: a test setting or a policy choice,specification
+INV-109,sensitivity_points,int,200,1,1000000,100;400,invented,"Latin hypercube points, 10 worlds each",specification
+INV-151,taper_start,int,365,1,3650,180;730,policy,"Last day a return counts in full. Locked by Grey, 2026-12-30. Used looking back as well as forward",predicate.py
+INV-152,taper_end,int,730,1,3650,545;1095,policy,"First day a return no longer counts. Locked by Grey, 2026-12-30",predicate.py
+INV-153,taper_shape,text,smooth,,,line;cliff,invented,smooth is 1 - (3u^2 - 2u^3) between the two days,predicate.py
+INV-154,pricing_days,int,60,1,3650,30;120,invented,Days after the day-30 verdict in which a missing price can be claimed and answered,predicate.py
+INV-155,pricing_fee,float,20,0,10000,5;200,invented,"USD paid by the claimant to the independent pricer, whatever the answer",specification
+INV-156,p_own_gas,frac,3/5,0,1,3/10;9/10,invented,One owner opens two wallets from the same private wallet. Replaces the link-clue rate INV-63,world.py
+INV-157,gas_services,int,5,1,1000,2;20,invented,"Public services that open wallets for anyone. Listed, so sharing one is no clue",world.py
+INV-158,trades_per_wallet,int,2,0,100,1;4,invented,Honest trades each party has with the rest of the world in the four years around the payment,world.py
+INV-159,value_sd,float,1.0,0,5,0.5;1.5,invented,Spread of payment values (standard deviation of the logarithm),world.py
+INV-160,lag_late,ints,366;729,0,3650,366;547,invented,"Late recapture, uniform",world.py
+INV-161,trace_hops,int,8,1,50,4;12,invented,Longest route a tracer follows. Longer routes are not seen,collectors.py
+INV-165,matched_step,frac,1/20,0,1,1/40;1/10,invented,"Second operating point: honest loss this far above the floor, so that the score threshold is really in use",run_gate_b.py
+INV-167,retired_influence_start,frac,1/20,0,1,-,invented,"The old stake band, where it began. Used only to show what the change of rule did. Not swept: a test setting or a policy choice",run_gate_b.py
+INV-168,retired_influence_cut,frac,1/5,0,1,-,invented,"The old stake band, where credit reached zero. Used only to show what the change of rule did. Not swept: a test setting or a policy choice",run_gate_b.py
+-,majority,frac,1/2,0,1,-,structural,More than half of the votes. A definition and not a guess. Not swept: a test setting or a policy choice,predicate.py
+-,year_days,int,365,365,366,-,structural,Days in a year. A unit. Not swept: a test setting or a policy choice,predicate.py
+INV-99,F1_margin,frac,1/20,0,1,-,invented,"Full test beats control-only by this. Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-100,F2_margin,frac,1/50,0,1,-,invented,"A class must earn this, averaged over attacks (was 1 point). Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-101,F3_margin,frac,1/50,0,1,-,invented,"The S gate must earn this over tiers only. Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-102,F4_ratio,frac,9/10,0,1,-,invented,"In-model attacks may not cost less than this share of Phi_M. Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-102,F4_share,frac,1/20,0,1,-,invented,"Share of in-model attacks allowed below that by chance. Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-103,F5_cap,frac,1/4,0,1,-,policy,"Newcomer credit withheld at day 30. Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-104,F6_margin,frac,1/50,0,1,-,invented,"Product must beat the minimum rule by this (was 1 point). Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-105,F7_margin,frac,1/20,0,1,-,invented,"A choice locked by Grey does worse than its alternative by this against adaptive attackers: report to Grey (was 1 point). Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-106,F8_margin,frac,1/20,0,1,-,invented,"Share of verdicts that may depend on how facts sharing a source record are counted (was 3 points of CFA). Not swept: fixed before the test, moving it afterwards would defeat it",falsifiers.py
+INV-113,phi_withdraw,frac,1/2,0,1,1/4;3/4,invented,Phi_M is withdrawn as a guide if the median best attack costs under this share of it,specification
+INV-110,toy_spread,frac,19/20,0,1,-,invented,"Illustration: score spread shared by one operator. Not swept: an illustration or reference, no result depends on it",check_maths.py
+INV-111,score_illustration,text,control half covered and clean 0.50; fully covered with one flag 0.85,,,-,invented,"Illustration. Not swept: an illustration, no result depends on it",specification
+INV-21,pilot_worlds,int,5,1,1000000,-,invented,Test worlds (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_components,int,30,1,1000000,-,invented,Components per stratum per world (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_calibration,int,60,1,1000000,-,invented,Calibration worlds. 59 is the fewest that can support the promise of section 6.1 (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_cal_components,int,5,1,1000000,-,invented,Established components of each honest stratum per calibration world (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_cal_new,int,20,1,1000000,-,invented,Newcomer components per calibration world (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_random,int,4,1,1000000,-,invented,New random strategies in each round (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_ce_steps,int,2,1,1000000,-,invented,Cross-entropy steps in each round (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_ce_size,int,12,1,1000000,-,invented,Strategies per step (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_streams,int,30,1,1000000,-,invented,Streams per strategy while searching (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_test_streams,int,40,1,1000000,-,invented,Streams per frozen strategy per test world (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_probe_cap,int,5,1,1000000,-,invented,Set-ups an attacker may probe (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_boot,int,20,1,1000000,-,invented,Resamples of the calibration worlds (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-21,pilot_boot_worlds,int,5,1,1000000,-,invented,Test worlds on which adaptive attacks are replayed under each resample (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-162,pilot_traders,int,300,0,1000000,-,invented,Background traders in a world (pilot). Pilot output is never evidence. Not swept: size of the pilot,world.py
+INV-163,pilot_rounds,int,5,1,1000000,-,invented,Optimise-observe-repeat rounds (pilot). Pilot output is never evidence. Not swept: size of the pilot,run_gate_b.py
+INV-169,matched_tolerance,frac,1/50,0,1,1/100;1/20,invented,Largest gap in honest loss between two compared designs on the test worlds. Clearly beyond it the comparison is void,falsifiers.py
+INV-170,boot_draws,int,20,2,100000,50,invented,Resamples of the calibration worlds that carry the error of tau into every result (full run),run_gate_b.py
+INV-170,boot_worlds,int,20,1,100000,50,invented,Test worlds on which adaptive attacks are replayed under each resample (full run),run_gate_b.py
+INV-171,beacon_lead_hours,int,24,1,10000,-,invented,Shortest time between publishing the freeze and the beacon round. Not swept: fixed before the test,beacon.py
+INV-172,full_traders,int,6500,0,1000000000,3000;12000,invented,"Background traders per world (full run): 10,000 principals less at most 3,480 used by planted cases",run_gate_b.py
+INV-173,cal_components,int,5,1,1000000,-,invented,"Established components of each honest stratum per calibration world (full run): 11 strata, about 50 in all. Not swept: a test setting or a policy choice",run_gate_b.py
+-,beacon_genesis,int,1692803367,1,10000000000,-,sourced-unchecked,"Unix time of round 1 of drand quicknet. Read on docs.megaeth.com/developer-docs/vrf and docs.drand.love/docs/specification, 2026-12-30. Not swept: a fact about the beacon",beacon.py
+-,beacon_period,int,3,1,10000000000,-,sourced-unchecked,"Seconds between rounds of drand quicknet. Read on docs.megaeth.com/developer-docs/vrf and docs.drand.love/docs/specification, 2026-12-30. Not swept: a fact about the beacon",beacon.py
+-,beacon_chain,text,52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971,,,-,sourced-unchecked,Chain hash of drand quicknet. Source as for beacon_genesis. Not swept: a fact about the beacon,beacon.py
+-,hour_seconds,int,3600,3600,3600,-,structural,Seconds in an hour. Not swept: a unit,beacon.py

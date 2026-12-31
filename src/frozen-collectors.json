@@ -1,0 +1,6 @@
+{
+ "collectors.py": "c950137297c4659dca49b2990034b9e054958afc1ef730fad9ec87bf2b5f4bdc",
+ "frozen": "2026-12-30",
+ "same_as": "formalisation/v0.6/collectors.py, the file Muse audited",
+ "rule": "any change makes a new version, and the result of the full run must then be reported under both"
+}

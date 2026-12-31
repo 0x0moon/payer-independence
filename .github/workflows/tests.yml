@@ -1,0 +1,19 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Boundary tests (195)
+        working-directory: src
+        run: python3 test_boundaries.py
+      - name: Leakage tests
+        working-directory: src
+        run: python3 test_leakage.py
+      - name: Maths checks
+        working-directory: src
+        run: python3 check_maths.py
