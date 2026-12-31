@@ -1,0 +1,75 @@
+%% Admission Predicate: how a payment earns credit. Same boxes, numbers and flows as architecture.svg.
+%% Formalisation v0.7. Sources for every label: architecture-notes.md
+%%{init: {"theme": "neutral", "flowchart": {"wrappingWidth": 300, "nodeSpacing": 30, "rankSpacing": 45}}}%%
+flowchart LR
+  A["<b>Payer A</b><br/>an agent"]
+  B["<b>Payee B</b><br/>an agent"]
+  BS["<b>8. BLIND SPOT: value returned off the ledger</b><br/>Known limitation — off-ledger returns not observed.<br/>Invisible to χ, like wallets nobody can link.<br/>Can keep nearly all undeserved credit."]
+
+  A ==>|"<b>1. Payment T, value v, bypasses the test</b><br/>Payment always settles — ADMIT grants credit only,<br/>never permission to pay."| B
+  B -.->|"value returned off the ledger"| BS
+  BS -.->|"not observed"| A
+
+  subgraph SRC["Evidence side of the trust boundary"]
+    C["<b>2. Evidence collectors</b><br/>Control signals · Funding flows · Recapture paths<br/>Price · Behaviour<br/>Inputs, not oracles: they can miss or misread.<br/>Known limitation: papers supplied by a caller can be false.<br/>The venue that runs them is trusted."]
+    NEW{{"<b>Newcomer posing</b><br/>Not reliably caught. Thin evidence withholds credit,<br/>but with an unlinked wallet it can still pass."}}
+  end
+
+  A -->|"public and platform data about A, B and T"| C
+  B -->|"public and platform data about A, B and T"| C
+
+  subgraph TEST["3. Three limbs: can one controller…"]
+    L1["<b>(i) determine both sides?</b><br/>If proven, credit falls to zero"]
+    SY{{"<b>Sybil pair</b><br/>Caught only if the link is found"}}
+    L2["<b>(ii) fund both sides?</b><br/>Credit falls as the share rises"]
+    FL{{"<b>Flash funding</b><br/>Taxed if the funder is traced"}}
+    L3["<b>(iii) recapture the value?</b><br/>Credit falls by the share returned"]
+    WA{{"<b>Wash loop</b><br/>Taxed by χ if the return is traced"}}
+  end
+
+  C -->|"control"| L1
+  C -->|"funding"| L2
+  C -->|"returns"| L3
+
+  X["<b>4. Circularity χ</b><br/>Share of the value that comes back<br/>a scale, not a pass or fail: 0 ··· 0.4 ······ 1<br/>Looks two years back and ahead.<br/>Weight tapers, day 365 to 730 (policy choice)"]
+  K["<b>5. Scaled credit</b><br/><b>v (1 − χ)</b> in the simple case. In full:<br/><b>v (1 − max(χ, f, g))</b>, χ at its cautious upper end<br/>Worked example, v = 100 (f = 0, g = 0, χ known):<br/>χ = 0 → credit 100<br/>χ = 0.4 → credit 60<br/>An honest pair with χ = 0 earns exactly 100. No cliff.<br/>Only ADMIT earns credit. Too little evidence, or a finding<br/>not rebutted, holds credit back, never the payment."]
+  U["<b>6. Credit consumer</b><br/>Platform, marketplace or reputation system<br/>Counts only scaled credit: volume, rewards, ranking<br/>The rest is discounted, not confiscated:<br/>the payment itself is untouched"]
+
+  C -->|"checks done, price and pattern findings"| K
+  L1 -->|"control: 0 credit; shared stake: g"| K
+  L2 -->|"common funder penalty: f"| K
+  L3 -->|"returns"| X
+  X -->|"χ"| K
+  K ==>|"scaled credit (60 of 100)"| U
+
+  M["<b>7. Attacker: one controller behind both A and B</b><br/>Pays itself and tries to turn the payment into undeserved credit.<br/>Each arrow is an attempt; each tag says what happens to it.<br/>Detection depends on finding the link or the return.<br/>How often that works has not been measured."]
+  M -->|"controls A"| A
+  M -->|"the same controller controls B"| B
+  M -->|"poses as new"| NEW
+  M -->|"attack attempt"| SY
+  M -->|"attack attempt"| FL
+  M -->|"attack attempt"| WA
+  NEW -.-|"aimed at"| C
+  SY -.-|"aimed at"| L1
+  FL -.-|"aimed at"| L2
+  WA -.-|"aimed at"| L3
+
+  ST["<b>Formalisation v0.7 — Gate A shipped with limitations (2026-12-30).</b><br/>Gate B simulation: pre-freeze run in progress, invented rates, result published either way.<br/>No measured error rate claimed yet."]
+  KEY["χ, f, g: shares from 0 to 1<br/>f: largest single common funder’s penalty<br/>g: smaller of one holder’s two stakes"]
+  ST ~~~ KEY
+
+  classDef pay fill:#FFFFFF,stroke:#1F2933,stroke-width:2px,color:#1F2933
+  classDef ev fill:#F5F7F9,stroke:#7B8794,color:#1F2933
+  classDef credit fill:#E6EFF9,stroke:#1F5FA8,stroke-width:2px,color:#1F2933
+  classDef attack fill:#FCF1E2,stroke:#9A5200,stroke-width:2px,color:#1F2933
+  classDef blind fill:#FFFFFF,stroke:#9A5200,stroke-width:2px,stroke-dasharray:9 6,color:#1F2933
+  classDef status fill:#E9EDF1,stroke:#4A5763,color:#1F2933
+  class A,B pay
+  class C,L1,L2,L3 ev
+  class X,K,U credit
+  class M,NEW,SY,FL,WA attack
+  class BS blind
+  class ST,KEY status
+  linkStyle 0 stroke:#1F2933,stroke-width:5px
+  linkStyle 9,10,11,12,13 stroke:#1F5FA8,stroke-width:2.5px
+  linkStyle 1,2,14,15,16,17,18,19,20,21,22,23 stroke:#9A5200,stroke-width:2px
