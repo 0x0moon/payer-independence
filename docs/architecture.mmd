@@ -1,5 +1,5 @@
 %% Admission Predicate: how a payment earns credit. Same boxes, numbers and flows as architecture.svg.
-%% Formalisation v0.7. Sources for every label: architecture-notes.md
+%% Drawn from formalisation v0.7. Sources for every label: architecture-notes.md
 %%{init: {"theme": "neutral", "flowchart": {"wrappingWidth": 300, "nodeSpacing": 30, "rankSpacing": 45}}}%%
 flowchart LR
   A["<b>Payer A</b><br/>an agent"]
@@ -42,7 +42,7 @@ flowchart LR
   X -->|"χ"| K
   K ==>|"scaled credit (60 of 100)"| U
 
-  M["<b>7. Attacker: one controller behind both A and B</b><br/>Pays itself and tries to turn the payment into undeserved credit.<br/>Each arrow is an attempt; each tag says what happens to it.<br/>Detection depends on finding the link or the return.<br/>How often that works has not been measured."]
+  M["<b>7. Attacker: one controller behind both A and B</b><br/>Pays itself and tries to turn the payment into undeserved credit.<br/>Each arrow is an attempt; each tag says what happens to it.<br/>Detection depends on finding the link or the return."]
   M -->|"controls A"| A
   M -->|"the same controller controls B"| B
   M -->|"poses as new"| NEW
@@ -54,22 +54,20 @@ flowchart LR
   FL -.-|"aimed at"| L2
   WA -.-|"aimed at"| L3
 
-  ST["<b>Formalisation v0.7 — Gate A shipped with limitations (2026-12-30).</b><br/>Gate B simulation: pre-freeze run in progress, invented rates, result published either way.<br/>No measured error rate claimed yet."]
   KEY["χ, f, g: shares from 0 to 1<br/>f: largest single common funder’s penalty<br/>g: smaller of one holder’s two stakes"]
-  ST ~~~ KEY
 
   classDef pay fill:#FFFFFF,stroke:#1F2933,stroke-width:2px,color:#1F2933
   classDef ev fill:#F5F7F9,stroke:#7B8794,color:#1F2933
   classDef credit fill:#E6EFF9,stroke:#1F5FA8,stroke-width:2px,color:#1F2933
   classDef attack fill:#FCF1E2,stroke:#9A5200,stroke-width:2px,color:#1F2933
   classDef blind fill:#FFFFFF,stroke:#9A5200,stroke-width:2px,stroke-dasharray:9 6,color:#1F2933
-  classDef status fill:#E9EDF1,stroke:#4A5763,color:#1F2933
+  classDef key fill:#E9EDF1,stroke:#4A5763,color:#1F2933
   class A,B pay
   class C,L1,L2,L3 ev
   class X,K,U credit
   class M,NEW,SY,FL,WA attack
   class BS blind
-  class ST,KEY status
+  class KEY key
   linkStyle 0 stroke:#1F2933,stroke-width:5px
   linkStyle 9,10,11,12,13 stroke:#1F5FA8,stroke-width:2.5px
   linkStyle 1,2,14,15,16,17,18,19,20,21,22,23 stroke:#9A5200,stroke-width:2px

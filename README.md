@@ -38,9 +38,12 @@ through unlinked wallets are not observed; most parameters are
 invented and await calibration; independent verification of χ is
 still needed. **No measured error rate is claimed.**
 
-Simulation (Gate B) is a frozen-design run on invented rates, to be
-published either way when it lands. No simulation results are
-claimed yet.
+The larger simulation (Gate B) was stopped on 1 January 2027 before
+its design was frozen, so it produced no result. The pilot figures
+in the formalisation are exploratory, on invented rates, and the
+adaptive-attacker result is a failure: an attacker posing as a
+newcomer kept almost all undeserved credit. A research note
+reporting the definition and the failure is in preparation.
 
 ## Open questions — critique welcome
 
